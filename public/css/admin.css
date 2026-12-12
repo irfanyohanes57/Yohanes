@@ -1,0 +1,42 @@
+:root{--tinta:#10302E;--tinta-2:#18403D;--daun:#1E6B5C;--kunyit:#F4B23E;--sambal:#D9432F;--kertas:#F1F4F2;--garis:#DCE4E1;--redup:#5B6B68;--lebar:250px}
+body{font-family:'Figtree',system-ui,sans-serif;color:#1B2B29;background:linear-gradient(rgba(241,244,242,.82),rgba(241,244,242,.82)),url('../images/background.jpg') center/cover no-repeat fixed var(--kertas);min-height:100vh}
+h1,h2,h3,h4,h5,.judul{font-family:'Bricolage Grotesque','Figtree',sans-serif;letter-spacing:-.015em}
+:focus-visible{outline:3px solid var(--kunyit);outline-offset:2px}
+.sidebar{position:fixed;inset:0 auto 0 0;width:var(--lebar);background:var(--tinta);color:#cfe0dc;display:flex;flex-direction:column;z-index:1040;transition:transform .25s}
+.sidebar .brand{display:flex;align-items:center;gap:.6rem;padding:1.3rem 1.4rem;color:#fff;font-family:'Bricolage Grotesque';font-weight:800;font-size:1.25rem;text-decoration:none}
+.sidebar .brand .logo{width:34px;height:34px;border-radius:10px;background:var(--kunyit);color:var(--tinta);display:grid;place-items:center}
+.sidebar .label{padding:.9rem 1.4rem .35rem;font-size:.8rem;color:#7fa39c}
+.sidebar nav a{display:flex;align-items:center;gap:.75rem;padding:.7rem 1.4rem;color:#cfe0dc;text-decoration:none;border-left:4px solid transparent;font-weight:500}
+.sidebar nav a:hover{background:var(--tinta-2);color:#fff}
+.sidebar nav a.aktif{background:var(--tinta-2);color:#fff;border-left-color:var(--kunyit)}
+.sidebar .bawah{margin-top:auto;padding:1rem 1.4rem;border-top:1px solid #24504b;font-size:.9rem}
+.utama{margin-left:var(--lebar);min-height:100vh;display:flex;flex-direction:column}
+.topbar{background:#fff;border-bottom:1px solid var(--garis);padding:.7rem 1.5rem;display:flex;align-items:center;justify-content:space-between;position:sticky;top:0;z-index:1030}
+.konten{padding:1.6rem;flex:1}
+.judul-halaman{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:.75rem;margin-bottom:1.25rem}
+.judul-halaman h1{font-size:1.6rem;font-weight:800;margin:0}
+.crumb{font-size:.9rem;color:var(--redup)}
+.panel{background:#fff;border:1px solid var(--garis);border-radius:14px;padding:1.3rem}
+.stat{display:flex;gap:1rem;align-items:center}
+.stat .ikon{width:52px;height:52px;border-radius:14px;display:grid;place-items:center;font-size:1.5rem}
+.stat .angka{font-family:'Bricolage Grotesque';font-weight:800;font-size:2rem;line-height:1}
+.stat small{color:var(--redup)}
+.batang{display:grid;grid-template-columns:110px 1fr 32px;gap:.7rem;align-items:center;margin-bottom:.6rem;font-size:.92rem}
+.batang .jalur{background:#E7EDEA;border-radius:999px;height:12px;overflow:hidden}
+.batang .isi{height:100%;background:var(--daun);border-radius:999px}
+.btn-utama{background:var(--daun);border:0;color:#fff;font-weight:600;border-radius:10px}
+.btn-utama:hover{background:#185a4d;color:#fff}
+.thumb{width:64px;height:48px;object-fit:cover;border-radius:8px;border:1px solid var(--garis);background:#dde5e2}
+.badge-jenis{background:#FFF1D2;color:#7a5200;font-weight:600;border-radius:8px;padding:.25rem .55rem}
+table.dataTable thead th{background:#F5F8F6;border-bottom:1px solid var(--garis)!important;font-weight:700}
+.dt-buttons .btn{border-radius:8px!important;margin-right:.35rem}
+.preview-gambar{width:100%;max-width:320px;aspect-ratio:4/3;object-fit:cover;border-radius:12px;border:1px solid var(--garis);background:#dde5e2}
+.form-label{font-weight:600}
+.menu-toggle{display:none}
+@media (max-width:991px){
+  .sidebar{transform:translateX(-100%)}
+  .sidebar.buka{transform:none}
+  .utama{margin-left:0}
+  .menu-toggle{display:inline-flex}
+}
+@media (prefers-reduced-motion:reduce){*{transition:none!important}}

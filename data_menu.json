@@ -1,0 +1,15 @@
+{
+  "judul": "Kuliner Tangsel - Minuman Kopi Jago",
+  "lokasi": "Tangerang Selatan",
+  "menu": [
+    { "id": 1, "nama": "Kopi Susu Jago", "kategori": "Coffee", "harga": 8000, "rekomendasi": false },
+    { "id": 2, "nama": "Jago Americano", "kategori": "Coffee", "harga": 8000, "rekomendasi": false },
+    { "id": 3, "nama": "Kopi Susu Oatside", "kategori": "Coffee", "harga": 12000, "rekomendasi": false },
+    { "id": 4, "nama": "Citrus Cold Brew", "kategori": "Coffee", "harga": 10000, "rekomendasi": false },
+    { "id": 5, "nama": "Vanilla Latte", "kategori": "Coffee", "harga": 10000, "rekomendasi": false },
+    { "id": 6, "nama": "Salted Caramel Latte", "kategori": "Coffee", "harga": 10000, "rekomendasi": true },
+    { "id": 7, "nama": "Mont Blanc Shake", "kategori": "Coffee", "harga": 12000, "rekomendasi": false },
+    { "id": 8, "nama": "Jago Chocolate", "kategori": "Non-Coffee", "harga": 12000, "rekomendasi": false },
+    { "id": 9, "nama": "Matcha Latte", "kategori": "Non-Coffee", "harga": 12000, "rekomendasi": true }
+  ]
+}
